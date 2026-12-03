@@ -515,7 +515,7 @@ If you have trouble opening the older releases, go to:
 
 This may be necessary because the release is a pre-release build.
 
-For a more stable experience, use **11.1 Build 1102**.
+For a more stable experience, use **11.1.3**.
 
 ---
 
