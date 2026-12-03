@@ -210,7 +210,7 @@ class IEWebPage(QWebEnginePage):
                         <tr><th>Active Profile</th><td><b>{self.browser_window.current_profile_name}</b></td></tr>
                         <tr><th>Profile User</th><td>{user}</td></tr>
                         <tr><th>Application Name</th><td>Internet Explorative</td></tr>
-                        <tr><th>Version</th><td>11.1.2</td></tr>
+                        <tr><th>Version</th><td>11.1.3</td></tr>
                         <tr><th>Developer</th><td>DanDevProjects</td></tr>
                         <tr><th>Rendering Engine</th><td>QtWebEngine / Chromium</td></tr>
                         <tr><th>Chromium Engine Version</th><td>{chromium_ver}</td></tr>
@@ -1024,7 +1024,7 @@ class AboutIEDialog(QDialog):
             " #0076d6;'><b>Internet</b> Explorative</span>"
         )
         ver_label = QLabel(
-            "Internet Explorative version: 11.1.2<br><b>Engine:</b>"
+            "Internet Explorative version: 11.1.3<br><b>Engine:</b>"
             " PyQt6 (Chromium 140)"
         )
         info_layout.addWidget(title_label)
