@@ -71,7 +71,7 @@ from PyQt6.QtWidgets import (
 )
 
 DEFAULT_HOME_URL = "https://start.me/p/ogowEx/start"
-MODERN_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+MODERN_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
 IE_UA = "Mozilla/5.0 (Windows NT 10.0; WOW64; Trident/7.0; rv:11.0) like Gecko"
 PROFILES_ROOT = os.path.join(os.path.expanduser("~"), ".ie_explorative_profiles")
 
